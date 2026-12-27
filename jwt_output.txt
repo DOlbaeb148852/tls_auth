@@ -1,0 +1,11 @@
+401  без токена: GET /api/tasks
+401  неверный пароль: POST /login
+200  вход alice: POST /login
+200  вход admin: POST /login
+201  user создаёт: POST /api/tasks
+200  user читает: GET /api/tasks
+403  user удаляет: DELETE /api/tasks/1
+401  чужой секрет: GET /api/tasks
+401  alg=none: GET /api/tasks
+401  просроченный: GET /api/tasks
+204  admin удаляет: DELETE /api/tasks/1
